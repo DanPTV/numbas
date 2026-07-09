@@ -1,0 +1,9 @@
+{
+  "name": "ptv-spend-attribution",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PTV Logistics marketing spend attribution engine (Phase 3) and dashboard.",
+  "scripts": {
+    "test": "node --test"
+  }
+}
